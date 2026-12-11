@@ -3,4 +3,4 @@ set -eu
 
 printf '%s\n' \
   'rq-positive-control' \
-  'generation=0'
+  'generation=1'
